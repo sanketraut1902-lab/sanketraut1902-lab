@@ -8,6 +8,9 @@
   <a href="https://github.com/sanketraut1902-lab">
     <img src="https://img.shields.io/badge/GitHub-sanketraut1902--lab-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
+  <a href="https://www.linkedin.com/in/sanket-raut-b793182a6">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
   <a href="mailto:sanketraut1902@gmail.com">
     <img src="https://img.shields.io/badge/Email-Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
@@ -170,6 +173,9 @@ To build a career in **Data Science, Machine Learning or Data Analytics**, apply
 <p align="center">
   <a href="https://github.com/sanketraut1902-lab">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/sanket-raut-b793182a6">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="mailto:sanketraut1902@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
